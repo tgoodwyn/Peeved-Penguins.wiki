@@ -77,6 +77,7 @@ _finishing a playable build_
 - if no pg, build levels 1-5
 
 #### Week 4
+_should be finishing all core gameplay_
 * test built levels
 
 #### Week 5
